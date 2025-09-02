@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Make Money Online — Practical, Legit Ways</title>
+  <meta name="description" content="A clean, modern one‑page guide that teaches proven, ethical ways to make money online: freelancing, digital products, affiliate marketing, YouTube, and more." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg: #0b0f14;
+      --card: #121826;
+      --muted: #97a3b6;
+      --text: #eaf0ff;
+      --brand: #6ee7b7; /* mint */
+      --brand-2: #22d3ee; /* cyan */
+      --accent: #f59e0b; /* amber */
+      --danger: #ef4444;
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+      --radius-xl: 20px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0}
+    body{
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, "Helvetica Neue", Arial, "Apple Color Emoji","Segoe UI Emoji";
+      background: radial-gradient(1200px 600px at 10% -10%, rgba(34,211,238,.08), transparent),
+                  radial-gradient(900px 800px at 110% 0%, rgba(110,231,183,.08), transparent),
+                  var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    a{color: var(--brand-2); text-decoration: none}
+    a:hover{text-decoration: underline}
+
+    .container{ width: min(1100px, 92%); margin-inline: auto }
+
+    /* Header */
+    header{
+      position: sticky; top:0; z-index: 50; backdrop-filter: saturate(1.5) blur(8px);
+      background: linear-gradient(180deg, rgba(11,15,20,.85), rgba(11,15,20,.55));
+      border-bottom: 1px solid rgba(255,255,255,.06);
+    }
+    .nav{ display:flex; align-items:center; justify-content: space-between; padding: 14px 0 }
+    .logo{ display:flex; align-items:center; gap:10px; font-weight:800; letter-spacing:.3px }
+    .logo-badge{ width:36px; height:36px; display:grid; place-items:center; border-radius:12px; background: linear-gradient(135deg, var(--brand), var(--brand-2)); box-shadow: var(--shadow) }
+    .logo svg{ width:18px; height:18px; }
+    .nav a.btn{ padding:10px 16px; border-radius: 12px; font-weight:600; background: linear-gradient(135deg, var(--brand-2), var(--brand)); color:#0b0f14; box-shadow: var(--shadow) }
+
+    /* Hero */
+    .hero{ padding: 72px 0 36px }
+    .hero-grid{ display:grid; grid-template-columns: 1.1fr .9fr; gap:28px; align-items:center }
+    .headline{ font-size: clamp(30px, 3.2vw + 12px, 54px); line-height:1.1; font-weight:900; letter-spacing:-.02em; margin:0 0 14px }
+    .eyebrow{ color: var(--brand); font-weight:700; letter-spacing:.2em; text-transform:uppercase; font-size:12px }
+    .sub{ color: var(--muted); max-width: 58ch }
+    .cta-row{ display:flex; gap:12px; flex-wrap:wrap; margin-top:22px }
+    .btn{ display:inline-flex; align-items:center; gap:10px; padding:14px 18px; border-radius:14px; font-weight:700; border:1px solid rgba(255,255,255,.08); background:#121826 }
+    .btn.primary{ background: linear-gradient(135deg, var(--brand), var(--brand-2)); color:#052227; border: none }
+    .kicker{ display:flex; gap:12px; align-items:center; margin-top:16px; color: var(--muted) }
+
+    /* Card */
+    .card{ background: linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.01)); border:1px solid rgba(255,255,255,.07); border-radius: var(--radius-xl); box-shadow: var(--shadow) }
+    .card.pad{ padding: 22px }
+    .illus{ aspect-ratio: 16/11; border-radius: 16px; background:
+      radial-gradient(600px 220px at 20% 20%, rgba(34,211,238,.18), transparent),
+      radial-gradient(600px 300px at 100% 0%, rgba(110,231,183,.18), transparent),
+      linear-gradient(135deg, #0e1624, #0b1220);
+      display:grid; place-items:center; overflow:hidden; border:1px solid rgba(255,255,255,.05)
+    }
+    .illus svg{ width: 72%; max-width:520px; opacity:.9 }
+
+    /* Badges */
+    .badges{ display:flex; gap:10px; flex-wrap: wrap; margin-top:14px }
+    .badge{ font-size:12px; padding:6px 10px; border-radius:999px; border:1px solid rgba(255,255,255,.12); color: var(--muted); background:#0f1624 }
+
+    /* Sections */
+    section{ padding: 46px 0 }
+    h2{ font-size: clamp(22px, 2vw + 10px, 34px); margin: 0 0 16px; letter-spacing: -.01em }
+    .lead{ color: var(--muted); max-width: 70ch }
+
+    /* Grid */
+    .grid{ display:grid; gap:18px }
+    .grid.cols-3{ grid-template-columns: repeat(3, minmax(0,1fr)) }
+    .grid.cols-2{ grid-template-columns: repeat(2, minmax(0,1fr)) }
+
+    .method{ padding:22px; display:flex; flex-direction:column; gap:12px }
+    .method h3{ margin:0; font-size:18px }
+    .method p{ margin:0; color: var(--muted) }
+    .pill{ font-size:11px; padding:6px 10px; border-radius:999px; background:rgba(34,211,238,.12); color:#7ee7f5; border:1px solid rgba(34,211,238,.25); font-weight:700; letter-spacing:.06em; text-transform:uppercase }
+
+    /* Checklist */
+    .checklist{ display:grid; gap:10px; margin-top:12px }
+    .check{ display:flex; gap:10px; align-items:flex-start; background: rgba(255,255,255,.02); border:1px solid rgba(255,255,255,.07); padding:14px; border-radius:14px }
+    .check .icon{ width:22px; height:22px; display:grid; place-items:center; border-radius:7px; background: rgba(110,231,183,.15); border: 1px solid rgba(110,231,183,.4) }
+
+    /* Table */
+    table{ width:100%; border-collapse: collapse; font-size:14px; overflow: hidden; border-radius:14px }
+    thead th{ text-align:left; color:#c8d3eb; background:#0e1522; padding:12px }
+    tbody td{ padding:12px; border-top:1px solid rgba(255,255,255,.06); color: var(--muted) }
+
+    /* FAQ */
+    details{ background: rgba(255,255,255,.02); border:1px solid rgba(255,255,255,.07); border-radius:14px; padding:14px 16px }
+    details + details{ margin-top:10px }
+    summary{ cursor:pointer; font-weight:700 }
+
+    /* Footer */
+    footer{ padding: 44px 0 80px; color: var(--muted) }
+
+    /* Responsive */
+    @media (max-width: 900px){
+      .hero-grid{ grid-template-columns: 1fr; }
+    }
+    @media (max-width: 720px){
+      .grid.cols-3{ grid-template-columns: 1fr }
+      .grid.cols-2{ grid-template-columns: 1fr }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="logo">
+        <div class="logo-badge" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M4 12a8 8 0 1 0 16 0A8 8 0 0 0 4 12Z" stroke="#052227" stroke-width="3"/>
+            <path d="M7 12c0 2.761 2.239 5 5 5 2.762 0 5-2.239 5-5" stroke="white" stroke-width="2"/>
+            <path d="M12 7v10" stroke="white" stroke-width="2"/>
+          </svg>
+        </div>
+        <span>Online Income</span>
+      </div>
+      <a class="btn" href="#start">Get the Starter Plan</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <div class="eyebrow">No hype. Just systems.</div>
+          <h1 class="headline">Make Money Online — The Practical Way</h1>
+          <p class="sub">Use legit, ethical strategies to build income from your laptop: freelancing, digital products, affiliate marketing, and audience‑driven content. Start lean, validate fast, and grow with systems — not luck.</p>
+          <div class="badges">
+            <span class="badge">Beginner‑friendly</span>
+            <span class="badge">Low cost to start</span>
+            <span class="badge">Works worldwide</span>
+          </div>
+          <div class="cta-row">
+            <a class="btn primary" href="#methods">Explore Methods</a>
+            <a class="btn" href="#faq">Read the FAQ</a>
+          </div>
+          <div class="kicker">⚠️ No guarantees. Results depend on effort, skills, and demand.</div>
+        </div>
+        <div class="card pad">
+          <div class="illus" aria-hidden="true">
+            <!-- Decorative vector illustration -->
+            <svg viewBox="0 0 600 360" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#22d3ee"/>
+                  <stop offset="100%" stop-color="#6ee7b7"/>
+                </linearGradient>
+              </defs>
+              <rect x="0" y="0" width="600" height="360" rx="18" fill="#0c1423"/>
+              <g opacity=".25">
+                <circle cx="520" cy="60" r="160" fill="url(#g1)"/>
+                <circle cx="120" cy="300" r="200" fill="url(#g1)"/>
+              </g>
+              <g transform="translate(70,70)">
+                <rect width="460" height="220" rx="14" fill="#111a2b" stroke="#1f2a44"/>
+                <rect x="20" y="20" width="200" height="24" rx="6" fill="#15223a"/>
+                <rect x="20" y="60" width="420" height="12" rx="6" fill="#1a2946"/>
+                <rect x="20" y="80" width="360" height="12" rx="6" fill="#1a2946"/>
+                <rect x="20" y="120" width="120" height="36" rx="10" fill="url(#g1)"/>
+                <rect x="160" y="120" width="120" height="36" rx="10" fill="#18243e"/>
+                <rect x="300" y="120" width="140" height="36" rx="10" fill="#18243e"/>
+              </g>
+            </svg>
+          </div>
+          <div class="badges" aria-label="categories">
+            <span class="badge">Freelancing</span>
+            <span class="badge">E‑commerce</span>
+            <span class="badge">Content</span>
+            <span class="badge">Affiliates</span>
+            <span class="badge">Courses</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Methods -->
+    <section id="methods">
+      <h2>Five Proven Ways to Earn Online</h2>
+      <p class="lead">Choose one lane, validate it with a tiny offer or a first client, and scale with repeatable processes. Here are beginner‑friendly options that actually work.</p>
+
+      <div class="grid cols-3">
+        <article class="card method">
+          <span class="pill">Skill → Cash</span>
+          <h3>Freelancing</h3>
+          <p>Offer services like writing, design, video editing, VA, or web dev. Pitch 10–20 businesses per week and build a portfolio with 3 strong samples.</p>
+          <div class="checklist">
+            <div class="check"><span class="icon">✓</span><div><strong>Fast start:</strong> sell a clear outcome, not hours.</div></div>
+            <div class="check"><span class="icon">✓</span><div><strong>Finding clients:</strong> cold email, LinkedIn, niche Facebook groups.</div></div>
+          </div>
+        </article>
+        <article class="card method">
+          <span class="pill">Create Once</span>
+          <h3>Digital Products</h3>
+          <p>Sell templates, ebooks, presets, or code snippets. Validate with a pre‑sell page and 10+ paid preorders before building fully.</p>
+          <div class="checklist">
+            <div class="check"><span class="icon">✓</span><div><strong>Leverage:</strong> scalable, low marginal cost.</div></div>
+            <div class="check"><span class="icon">✓</span><div><strong>Traffic:</strong> YouTube, Twitter, Pinterest, SEO.</div></div>
+          </div>
+        </article>
+        <article class="card method">
+          <span class="pill">Teach</span>
+          <h3>Online Courses</h3>
+          <p>Turn expertise into cohort classes or self‑paced lessons. Start with a 90‑minute workshop, then expand into a full curriculum.</p>
+          <div class="checklist">
+            <div class="check"><span class="icon">✓</span><div><strong>Proof:</strong> show student outcomes and projects.</div></div>
+            <div class="check"><span class="icon">✓</span><div><strong>Tools:</strong> live on Zoom; host on Teachable/Gumroad/etc.</div></div>
+          </div>
+        </article>
+        <article class="card method">
+          <span class="pill">Audience</span>
+          <h3>Affiliate Marketing</h3>
+          <p>Recommend products you trust and earn a commission. Focus on honest reviews, comparison posts, and tutorial videos.</p>
+          <div class="checklist">
+            <div class="check"><span class="icon">✓</span><div><strong>Win‑win:</strong> help users decide; disclose affiliation.</div></div>
+            <div class="check"><span class="icon">✓</span><div><strong>SEO:</strong> target buyer‑intent keywords.</div></div>
+          </div>
+        </article>
+        <article class="card method">
+          <span class="pill">Media</span>
+          <h3>YouTube/Shorts</h3>
+          <p>Create searchable tutorials and product explainers. Monetize with ads, sponsors, and product sales.</p>
+          <div class="checklist">
+            <div class="check"><span class="icon">✓</span><div><strong>System:</strong> script → record → edit → thumbnail → post.</div></div>
+            <div class="check"><span class="icon">✓</span><div><strong>Consistency:</strong> 2–3 videos/week for 12 weeks.</div></div>
+          </div>
+        </article>
+        <article class="card method">
+          <span class="pill">Stores</span>
+          <h3>Simple E‑commerce</h3>
+          <p>Sell small catalog items or print‑on‑demand. Validate with 20 test orders before scaling ads.</p>
+          <div class="checklist">
+            <div class="check"><span class="icon">✓</span><div><strong>Start lean:</strong> one product, one audience.</div></div>
+            <div class="check"><span class="icon">✓</span><div><strong>Traffic:</strong> organic social and creator collabs.</div></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Roadmap table -->
+    <section>
+      <h2>Your 6‑Week Starter Roadmap</h2>
+      <p class="lead">Ship something small every week. Momentum beats perfection.</p>
+      <div class="card pad" id="start">
+        <div style="overflow:auto">
+          <table>
+            <thead>
+              <tr>
+                <th>Week</th>
+                <th>Focus</th>
+                <th>Deliverable</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>1</td><td>Pick a lane + research</td><td>One‑page plan + 10 leads/ideas</td></tr>
+              <tr><td>2</td><td>Offer & positioning</td><td>Clear promise + pricing page</td></tr>
+              <tr><td>3</td><td>Proof</td><td>3 portfolio samples / demo product</td></tr>
+              <tr><td>4</td><td>Distribution</td><td>First 2 blog posts or 3 videos</td></tr>
+              <tr><td>5</td><td>Sales</td><td>20 pitches / preorders sent</td></tr>
+              <tr><td>6</td><td>Iteration</td><td>Refine based on data + testimonials</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pitfalls & Tips -->
+    <section>
+      <div class="grid cols-2">
+        <div class="card pad">
+          <h2>Common Pitfalls</h2>
+          <ul>
+            <li>Chasing shiny objects instead of mastering one channel.</li>
+            <li>Building before validating demand with preorders or clients.</li>
+            <li>Ignoring basic accounting, taxes, and terms of service.</li>
+            <li>Copying others’ content; publish originals and cite sources.</li>
+          </ul>
+        </div>
+        <div class="card pad">
+          <h2>Quick Wins</h2>
+          <ul>
+            <li>Package a small, specific outcome (e.g., “Edit 1 TikTok + thumbnail”).</li>
+            <li>Use templates & checklists to deliver faster and consistently.</li>
+            <li>Ask for testimonials and referrals after each successful job.</li>
+            <li>Batch work: plan, record, and edit in blocks to save time.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <h2>FAQ</h2>
+      <details>
+        <summary>How much can I make?</summary>
+        <p>There are no guarantees. Income depends on market demand, skill level, pricing, and consistency. Treat this as a small business.</p>
+      </details>
+      <details>
+        <summary>Do I need money to start?</summary>
+        <p>You can start with near‑zero cost using free tools. Invest gradually in better gear, hosting, or ads once you have validation.</p>
+      </details>
+      <details>
+        <summary>Is this available worldwide?</summary>
+        <p>Yes, most ideas work globally, but always follow local laws, platform policies, and tax rules in your country.</p>
+      </details>
+    </section>
+
+    <!-- Newsletter / Lead form -->
+    <section>
+      <div class="card pad">
+        <h2>Free Starter Kit</h2>
+        <p class="lead">Get a one‑page plan template, a cold‑email script, and a 12‑video content checklist. Delivered by email.</p>
+        <form class="grid cols-2" onsubmit="event.preventDefault(); this.querySelector('button').innerText='Sent! Check your inbox';">
+          <label>
+            <span>Email</span>
+            <input type="email" required placeholder="you@example.com" style="width:100%; margin-top:6px; padding:14px 12px; background:#0e1523; color:var(--text); border:1px solid rgba(255,255,255,.08); border-radius:12px;" />
+          </label>
+          <label>
+            <span>Name</span>
+            <input type="text" required placeholder="Your name" style="width:100%; margin-top:6px; padding:14px 12px; background:#0e1523; color:var(--text); border:1px solid rgba(255,255,255,.08); border-radius:12px;" />
+          </label>
+          <button class="btn primary" type="submit" style="grid-column: 1 / -1; justify-content:center">Email Me the Kit</button>
+          <small style="grid-column: 1 / -1; color:var(--muted)">By subscribing you agree to receive occasional emails. Unsubscribe anytime.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© <span id="y"></span> Online Income. For education only. No financial advice.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
